@@ -24,7 +24,7 @@ Tools I built to take repeated work off my hands, most of them around coding age
     <td width="50%" valign="top">
       <a href="https://ettoremodina-webportfolio.netlify.app/projects/agent-workflow"><img src="assets/projects/agent-workflow.jpg" width="100%" alt="The Agent Workflow poster: a one-eyed robot among the repositories, wires and subagents it looks after"></a>
       <h3>Agent Workflow</h3>
-      The control centre for my coding agents: skills, subagents and memory shared across projects, and a dashboard that follows the Git state of all my repositories.
+      The control centre for my coding agents: skills, subagents and memory shared across projects, a dashboard that follows the Git state of all my repositories, and a hub that runs my apps.
       <br><br>
       <a href="https://ettoremodina-webportfolio.netlify.app/projects/agent-workflow"><b>Write-up</b></a>
     </td>
@@ -38,11 +38,11 @@ Tools I built to take repeated work off my hands, most of them around coding age
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://ettoremodina-webportfolio.netlify.app/projects/knowledge"><img src="assets/projects/knowledge.jpg" width="100%" alt="The catalog of visuals and assets in the Learning Library's control center"></a>
+      <a href="https://ettoremodina-webportfolio.netlify.app/projects/knowledge"><img src="assets/projects/knowledge.jpg" width="100%" alt="An illustration of the Learning Library: questions become saved lessons, and feedback guides the next one"></a>
       <h3>Learning Library</h3>
-      A personal learning library where questions become saved lessons written by an agent, and my feedback shapes how the next one is taught.
+      A system for studying with an AI tutor that learns you: a graph of what you know, questions checked before they are asked, interactive simulations. The code will be public soon.
       <br><br>
-      <a href="https://ettoremodina-webportfolio.netlify.app/projects/knowledge"><b>Write-up</b></a> · <a href="https://github.com/ettoremodina/Knowledge-public">Code</a>
+      <a href="https://ettoremodina-webportfolio.netlify.app/projects/knowledge"><b>Write-up</b></a>
     </td>
     <td width="50%" valign="top">
       <a href="https://ettoremodina-webportfolio.netlify.app/projects/voice-expense-tracker"><img src="assets/projects/voice-expense-tracker.jpg" width="100%" alt="The Voice Expense Tracker pipeline: voice input, model extraction, confirmed entry"></a>
